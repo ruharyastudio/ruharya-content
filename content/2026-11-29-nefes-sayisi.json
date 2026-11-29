@@ -1,0 +1,10 @@
+{
+  "series": "NEFES · KISA TEST",
+  "theme": "dark",
+  "slides": [
+    {"kind": "cover", "kicker": "ETKİLEŞİM · KISA TEST", "title": "Bir dakikada <em>kaç</em> nefes?", "lead": "Önce tahmin et, sonra kaydır."},
+    {"kind": "text", "kicker": "CEVAP · DİNLENME", "title": "Yaklaşık <em>12–20</em> nefes", "body": ["Dinlenen sağlıklı bir yetişkin dakikada genellikle 12 ile 20 arasında nefes alır.", "Bu aralık kişiden kişiye, yaşa ve duruma göre değişir."], "src": "StatPearls, Respiratory Rate / Eupnea (NBK537306)"},
+    {"kind": "text", "kicker": "HESAP · BİR GÜN", "title": "Bir günde <em>kabaca</em> kaç?", "body": ["Dakikada 16 nefes varsayarsak: 16 × 1.440 dakika = 23.040.", "Bu, tahmini bir hesaptır. Uyku, hareket ve heyecan sayıyı değiştirir."], "src": "Basit çarpma; 16 değeri 12–20 aralığının ortasıdır"},
+    {"kind": "cta", "title": "Sen kaç tahmin ettin?", "body": "Yorumlara bir sayı yaz. Kaydet ve nefesi bilen birine gönder."}
+  ]
+}
