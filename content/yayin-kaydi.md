@@ -34,3 +34,4 @@
 | 2026-11-26 | Bilim carousel'i (20:30) | Nefesi kim sayar? Pre-Bötzinger kompleksi (Smith ve ark., Science 1991; yenidoğan sıçan dilimi) | Bilim (Smith ve ark., 1991) | 6b07e73ff13f49a925a2258b |
 | 2026-11-27 | Öğreti carousel'i (20:30) | Atlas No. 11 · Üflemek ve ruh: Hicr 15:29 ve Sâd 38:72'de nefh | Kur'an / İslam | 6b096ade1fd46e62e73c4f80 |
 | 2026-11-28 | Pratik carousel'i | Yürürken nefesini fark et: Satipaṭṭhāna iriyāpatha (MN 10), üç adım + özet kart | Theravāda Budizm | 6b0abc71e126bb75972546ec |
+| 2026-11-29 | Etkileşim (20:30) | Bir dakikada kaç nefes? Kısa test: dinlenme 12–20 (StatPearls), 16 × 1.440 günlük hesap | Bilim (StatPearls) | 6b0c0de5ddde5ee10f1fd450 |
