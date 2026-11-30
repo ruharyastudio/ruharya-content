@@ -1,0 +1,50 @@
+{
+  "series": "NEFES GELENEKLERİ ATLASI · NO. 12",
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "ATLAS NO. 12 · NEY",
+      "title": "Kamıştan <em>ses</em>",
+      "lead": "Mesnevî'nin açılış beyitlerinde bir ney, kesildiği sazlıktan ayrılığını anlatır."
+    },
+    {
+      "kicker": "01 · METİN",
+      "title": "Sazlıktan <em>kesilen</em>",
+      "body": [
+        "<b>کز نِیِستان تا مرا بُبْریدهاند / در نَفیرم مرد و زن نالیدهاند</b>",
+        "Sazlıktan kesildiğimden beri, inleyişimde erkek ve kadın inledi."
+      ],
+      "src": "Mevlânâ, Mesnevî I, beyit 2 (Farsça metin, ganjoor.net)"
+    },
+    {
+      "kicker": "02 · SES",
+      "title": "Üflenen <em>nefes</em>",
+      "body": [
+        "Ney, üflenen havanın içinde titreşmesiyle çalar. Sesi nefesle çıkar; nefes kesilince ses de biter.",
+        "Beyit dinlemeye çağırarak başlar: ney kendi hikâyesini anlatır, bunu <b>dinlemek</b> gerekir."
+      ],
+      "src": "Mesnevî I, beyit 1; üflemeli çalgının genel işleyişi (akustik bilgisi)"
+    },
+    {
+      "kicker": "03 · YORUM",
+      "title": "Feryat, <em>nefes</em> değil",
+      "body": [
+        "Beyitte ney'in sesi için <b>nefîr</b> (inleme, feryat) kelimesi geçer.",
+        "Metin ayrılığı bir ses olarak anlatır; bir nefes tekniği tarif etmez. Bu okuma metnin kendi kelimelerinden çıkar."
+      ],
+      "src": "Mesnevî I, beyit 2 (Farsça metin; 'nefîr' kelimesi)"
+    },
+    {
+      "kind": "steps",
+      "kicker": "ÖZET KART · KAYDET",
+      "title": "Üç cümle, <em>bir ney</em>",
+      "steps": [
+        "<b>Metin</b>: ney sazlıktan kesildiği için inler (Mesnevî I, 1–2)",
+        "<b>Ses</b>: ney, içinden geçen hava ile çalar",
+        "<b>Sınır</b>: beyitler ayrılığı anlatır; bir nefes pratiği tarif etmez"
+      ],
+      "note": "Bu hafta bir sesin nefesle nasıl çıktığını dinle; hangi sesin nefesinden geldiğini yorumlara yaz.<br>Kaydet; bu kartı nefesinin sesini fark etmeyen birine gönder."
+    }
+  ]
+}
