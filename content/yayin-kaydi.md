@@ -35,3 +35,4 @@
 | 2026-11-27 | Öğreti carousel'i (20:30) | Atlas No. 11 · Üflemek ve ruh: Hicr 15:29 ve Sâd 38:72'de nefh | Kur'an / İslam | 6b096ade1fd46e62e73c4f80 |
 | 2026-11-28 | Pratik carousel'i | Yürürken nefesini fark et: Satipaṭṭhāna iriyāpatha (MN 10), üç adım + özet kart | Theravāda Budizm | 6b0abc71e126bb75972546ec |
 | 2026-11-29 | Etkileşim (20:30) | Bir dakikada kaç nefes? Kısa test: dinlenme 12–20 (StatPearls), 16 × 1.440 günlük hesap | Bilim (StatPearls) | 6b0c0de5ddde5ee10f1fd450 |
+| 2026-11-30 | Öğreti carousel'i (20:30) | Atlas No. 12 · Ney: Mesnevî I, 1–2 (sazlıktan kesilen ney, nefîr; Ganjoor Farsça metin) | Tasavvuf / Mevlevî | 6b0d5fa38c031e5c765b33c2 |
