@@ -1,0 +1,44 @@
+{
+  "series": "NEFES PRATİĞİ",
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "PRATİK · BÜZÜK DUDAK",
+      "title": "Dudakla <em>uzun</em> veriş",
+      "lead": "Nefes verirken dudaklarını ıslık çalar gibi büz; veriş yavaşlar."
+    },
+    {
+      "kind": "text",
+      "kicker": "01 · NE İŞE YARAR",
+      "title": "Tedavi değil, <em>yardımcı</em>",
+      "body": [
+        "Büzük dudak nefesi, nefes verişini dudaklardan yavaş bir akışa çeviren basit bir tekniktir. Akciğer hastalığı olan kişilerde solunum egzersizi olarak kullanılır.",
+        "Hastalığı tedavi etmez; bazı belirtileri hafifletebilir."
+      ],
+      "src": "Cleveland Clinic, \"Pursed-Lip Breathing\" (anlatım bize ait)"
+    },
+    {
+      "kind": "steps",
+      "kicker": "02 · UYGULAMA",
+      "title": "Üç adım, <em>uzun</em> veriş",
+      "steps": [
+        "Omuzlarını gevşet. Ağzın kapalıyken burundan yavaşça, yaklaşık iki saniye nefes al; karnın dışarı genişlesin.",
+        "Dudaklarını ıslık çalar ya da sıcak bir çayı üflermiş gibi büz.",
+        "Dört saniye ya da daha uzun, yumuşakça ver; karnın yavaşça içeri çekilsin. Zorlama."
+      ],
+      "note": "Baş dönmesi ya da halsizlikte dinlen. Ani ya da ağır nefes darlığında, göğüs ağrısında 112'yi ara."
+    },
+    {
+      "kind": "steps",
+      "kicker": "ÖZET KART · KAYDET",
+      "title": "Akılda <em>kalsın</em>",
+      "steps": [
+        "<b>Burundan</b> al, iki saniye",
+        "<b>Dudakla</b> büz, dört saniye ver",
+        "<b>Zorlamadan</b> ver, sakin kal"
+      ],
+      "note": "Nefesin hangi anda hızlanıyor, fark ettin mi? Yorumlara yaz.<br>Kaydet; nefesine dikkat etmesi gereken birine gönder."
+    }
+  ]
+}

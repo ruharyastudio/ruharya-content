@@ -35,7 +35,7 @@ Kullanılan konu `yayin-kaydi.md`'ye işlenir; bu listeden silinmez, yanına ✅
 - ✅ Nefes sayma (1'den 10'a) — Zen susokukan'a bağla — Atlas No. 4'e (tın-, dinlenmek) bağlandı; Visuddhimagga VIII.190-195 — 2026-11-10
 - ✅ Fizyolojik iç çekiş (çift nefes alma + uzun verme) — Balban ve ark., Cell Reports Medicine, 2023 — 2026-11-05 (panel fikri i11)
 - ✅ Yürürken nefese farkındalık: yürüyüş bir dikkat nesnesi — Majjhima Nikāya 10, iriyāpatha bölümü — 2026-11-28
-- Büzük dudak nefesi (pursed-lip): burundan al, dudaklardan yavaş ver — Cleveland Clinic / American Lung Association (kaynak doğrula)
+- ✅ Büzük dudak nefesi (pursed-lip): burundan al, dudaklardan 4+ saniye ver — Cleveland Clinic "Pursed-Lip Breathing" — 2026-12-01 (tedavi değil, belirti hafifletici; 112 notu)
 - Oturarak diyafram nefesi: sandalyede, omuzlar gevşek — Cleveland Clinic "Diaphragmatic Breathing" oturma varyasyonu
 - Burundan nefesi fark etmek: gün içinde ağızdan mı burundan mı? (gözlem pratiği; bilim gönderisi Lundberg 1995 ile bağlanabilir)
 
