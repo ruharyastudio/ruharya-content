@@ -36,3 +36,4 @@
 | 2026-11-28 | Pratik carousel'i | Yürürken nefesini fark et: Satipaṭṭhāna iriyāpatha (MN 10), üç adım + özet kart | Theravāda Budizm | 6b0abc71e126bb75972546ec |
 | 2026-11-29 | Etkileşim (20:30) | Bir dakikada kaç nefes? Kısa test: dinlenme 12–20 (StatPearls), 16 × 1.440 günlük hesap | Bilim (StatPearls) | 6b0c0de5ddde5ee10f1fd450 |
 | 2026-11-30 | Öğreti carousel'i (20:30) | Atlas No. 12 · Ney: Mesnevî I, 1–2 (sazlıktan kesilen ney, nefîr; Ganjoor Farsça metin) | Tasavvuf / Mevlevî | 6b0d5fa38c031e5c765b33c2 |
+| 2026-12-01 | Pratik carousel'i (20:30) | Dudakla uzun veriş: büzük dudak nefesi (Cleveland Clinic "Pursed-Lip Breathing"; tedavi değil, belirti hafifletici) | Modern / fizyoloji | 6b0eb0e9a534b9f435decf74 |
