@@ -13,7 +13,7 @@ Kullanılan konu `yayin-kaydi.md`'ye işlenir; bu listeden silinmez, yanına ✅
 - Arapça n-f-s kökü: nefes, nefs, nefîs arasındaki bağ
 - ✅ Kur'an'da "nefh" (üfleme) ve ruh imgesi — Hicr 15:29, Sâd 38:72 (tarafsız anlatım) — 2026-11-27 (Atlas No. 11)
 - İbranice: rûaḥ, nefeş, neşamâ; Yaratılış 2:7'de "hayat nefesi"
-- Antik Yunan pneuma: Stoacılarda evreni dolduran etkin ilke
+- ✅ Antik Yunan pneuma: Stoacılarda ruh ve doğa — Diogenes Laertius VII (Stoacılar bölümü) — 2026-12-04 (Atlas No. 13)
 - Latince spiritus: spirit, inspire, expire, respire etimolojisi
 - ✅ Eski Türkçe "tın": nefes, ruh, can; "tınmak" (dinlenmek) bağlantısı
 - ✅ Taocu gelenek: qi ve "gerçek insan topuklarından nefes alır" — Zhuangzi 6. bölüm — 2026-11-16 (Atlas No. 7; zhēnrén, zhǒng/hóu, Giles 1889 notu, Shuowen "xī" = kalp + burun, tiānjī)
