@@ -1,0 +1,50 @@
+{
+  "series": "NEFES GELENEKLERİ ATLASI · NO. 13",
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "ATLAS NO. 13 · PNEUMA",
+      "title": "Ruh bir <em>nefes</em> mi?",
+      "lead": "Stoacılar ruhu bir pneuma, yani bir nefes olarak anlatırdı: onunla nefes alır, onunla hareket ederiz."
+    },
+    {
+      "kicker": "01 · METİN",
+      "title": "Ruh, <em>pneûma</em>",
+      "body": [
+        "Diogenes Laertius'un aktardığına göre Zenon, Antipater ve Poseidonios ruhun bir <b>pneûma</b> olduğunu söyler.",
+        "Pneûma kelimesi nefes ve hava akımı anlamına gelir. Metin bunu ruhun nefesle ve hareketle ilgisi üzerinden açıklar."
+      ],
+      "src": "Diogenes Laertius, Filozofların Yaşamları VII. kitap, Stoacılar (Fordham metni, LXXXIV)"
+    },
+    {
+      "kicker": "02 · DOĞA",
+      "title": "Ateşli bir <em>nefes</em>",
+      "body": [
+        "Aynı bölümde doğa, bir sanat ilkesine göre üretime ilerleyen <b>ateşli bir nefes</b> olarak anlatılır.",
+        "Bu bir aktarımdır: Diogenes bu görüşleri bildirir, kanıtlamaz. Okuyucu için sınır da buradadır."
+      ],
+      "src": "Diogenes Laertius VII, LXXXIV (doğanın tarifi, 'ateşli nefes' ifadesi)"
+    },
+    {
+      "kicker": "03 · YORUM",
+      "title": "Bir <em>kelime</em>, çok anlam",
+      "body": [
+        "Aynı nefes sözü metinde hem canlının solunumu hem de duyulara giden bir <b>nefes türü</b> için kullanılır.",
+        "Bu çok anlamlılık, Stoa'nın nefesi ruh ile dünya arasında bir köprü gibi düşündüğünü gösterir; bu bir okuma önerisidir, metnin açık cümlesi değildir."
+      ],
+      "src": "Diogenes Laertius VII, XXXVI (duyulara giden nefes) ve LXXXIV"
+    },
+    {
+      "kind": "steps",
+      "kicker": "ÖZET KART · KAYDET",
+      "title": "Üç cümle, <em>bir pneûma</em>",
+      "steps": [
+        "<b>Ruh</b>: Zenon ve Antipater'e göre ruh bir pneûma'dır",
+        "<b>Doğa</b>: doğa, ateşli bir nefes olarak anlatılır",
+        "<b>Sınır</b>: bunlar bir öğretinin aktarımıdır, bugünkü anlamda kanıt değildir"
+      ],
+      "note": "Bu hafta bir nefesi fark et ve hangi sözcükle adlandırdığını yorumlara yaz.<br>Kaydet; bu kartı nefesini hiç düşünmemiş birine gönder."
+    }
+  ]
+}
