@@ -36,6 +36,8 @@ Kullanılan konu `yayin-kaydi.md`'ye işlenir; bu listeden silinmez, yanına ✅
 - ✅ Fizyolojik iç çekiş (çift nefes alma + uzun verme) — Balban ve ark., Cell Reports Medicine, 2023 — 2026-11-05 (panel fikri i11)
 - ✅ Yürürken nefese farkındalık: yürüyüş bir dikkat nesnesi — Majjhima Nikāya 10, iriyāpatha bölümü — 2026-11-28
 - ✅ Büzük dudak nefesi (pursed-lip): burundan al, dudaklardan 4+ saniye ver — Cleveland Clinic "Pursed-Lip Breathing" — 2026-12-01 (tedavi değil, belirti hafifletici; 112 notu)
+- ✅ Dakikada altı nefes: rezonans hızı, beş al beş ver — Lehrer ve Gevirtz, Frontiers in Psychology 2014 (doi 10.3389/fpsyg.2014.00756) — 2026-12-05 (Kutu nefesi 4-4-4-4 denemesi ALT_KONU kuralına takıldığı için yerine geçti)
+- Kutu nefesi (4-4-4-4): 4-7-8 (2026-10-31) ve nefes sayma (2026-11-10) ile alt konu örtüşüyor; kullanılmadan kaldı
 - Oturarak diyafram nefesi: sandalyede, omuzlar gevşek — Cleveland Clinic "Diaphragmatic Breathing" oturma varyasyonu
 - Burundan nefesi fark etmek: gün içinde ağızdan mı burundan mı? (gözlem pratiği; bilim gönderisi Lundberg 1995 ile bağlanabilir)
 
