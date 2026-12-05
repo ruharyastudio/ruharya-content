@@ -1,0 +1,44 @@
+{
+  "series": "NEFES PRATİĞİ",
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "PRATİK · YAVAŞ RİTİM",
+      "title": "Dakikada <em>altı</em> nefes",
+      "lead": "On saniyelik bir döngü, yavaş ve düzenli bir ritim."
+    },
+    {
+      "kind": "text",
+      "kicker": "01 · NEDEN ALTI?",
+      "title": "Kalp ile <em>nefes</em> aynı hızda",
+      "body": [
+        "Kalp hızındaki dalgalanmalar, nefesle birlikte en belirgin hâle dakikada yaklaşık altı nefeste gelir. Bu hıza rezonans hızı denir.",
+        "Birçok çalışmada en belirgin etki bu hızda görülür; ancak uygun hız kişiden kişiye değişebilir."
+      ],
+      "src": "Lehrer ve Gevirtz, Frontiers in Psychology, 2014 (doi 10.3389/fpsyg.2014.00756)"
+    },
+    {
+      "kind": "steps",
+      "kicker": "02 · UYGULAMA",
+      "title": "Beş al, <em>beş</em> ver",
+      "steps": [
+        "Omuzlarını gevşet. Burnundan beş saniyede yavaşça nefes al.",
+        "Beş saniyede, zorlamadan nefes ver.",
+        "Bu ritmi bir dakika sürdür. Sayıdan çıkıp sadece hissetmeye geç."
+      ],
+      "note": "Baş dönmesi, nefes darlığı ya da rahatsızlık hissedersen hızı bırak, normal nefesine dön. Sağlık sorunun varsa önce hekimine danış."
+    },
+    {
+      "kind": "steps",
+      "kicker": "ÖZET KART · KAYDET",
+      "title": "Bunu <em>hatırla</em>",
+      "steps": [
+        "<b>Beş</b> al, beş ver",
+        "<b>Altı</b> nefes, bir dakika",
+        "<b>Dinle</b>, ne değişti?"
+      ],
+      "note": "Bir dakika sonra kendini nasıl hissediyorsun? Yorumlara yaz.<br>Kaydet; nefesine dikkat etmesi gereken birine gönder."
+    }
+  ]
+}
