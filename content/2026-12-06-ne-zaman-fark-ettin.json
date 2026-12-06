@@ -1,0 +1,10 @@
+{
+  "series": "NEFES · PAZAR SORUSU",
+  "theme": "dark",
+  "slides": [
+    {"kind": "cover", "kicker": "ETKİLEŞİM · PAZAR", "title": "Nefesini en son <em>ne zaman</em> fark ettin?", "lead": "Tek harfle cevap ver."},
+    {"kind": "text", "kicker": "SEÇENEKLER", "title": "Hangisi <em>sana</em> yakın?", "body": ["A · Bu sabah", "B · Bu hafta", "C · Hatırlamıyorum"]},
+    {"kind": "text", "kicker": "CEVAP YOK", "title": "Her cevap <em>yerinde</em>", "body": ["Hatırlamamak da bir cevaptır.", "Acele etmeden, sadece kendine bak."]},
+    {"kind": "cta", "title": "Sen hangisini seçtin?", "body": "Yorumlara tek harf yaz. Kaydet ve nefesine dikkat etmesi gereken birine gönder."}
+  ]
+}
