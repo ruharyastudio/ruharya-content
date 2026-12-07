@@ -1,0 +1,50 @@
+{
+  "series": "NEFES GELENEKLERİ ATLASI · NO. 14",
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "ATLAS NO. 14 · ANKH",
+      "title": "Burnuna tutulan <em>işaret</em>",
+      "lead": "Mısır sanatında ankh yaşamı simgeler; bazı sahnelerde tanrılar onu kralın burnuna doğru uzatır."
+    },
+    {
+      "kicker": "01 · SİMGE",
+      "title": "<em>Ankh</em>: yaşam",
+      "body": [
+        "Mısır yazısında ankh işareti <b>yaşam</b> sözcüğünü yazmak için kullanılır.",
+        "Zamanla işaret, yaşamın kendisinin simgesi olur ve tanrıların ya da firavunların elinde görülür."
+      ],
+      "src": "Wikipedia, 'Ankh' (Mısır yazısı ve simge kullanımı)"
+    },
+    {
+      "kicker": "02 · SAHNE",
+      "title": "Burna <em>tutulan</em> işaret",
+      "body": [
+        "Sanat betimlemelerinde tanrılar ankhı kralın burnuna doğru tutar. Bu sahne, yaşam nefesini sunmak olarak okunur.",
+        "Bu bir yorumdur: betimleme kalıcıdır, ama anlamın tek ve kesin okuması değildir."
+      ],
+      "src": "Wikipedia, 'Ankh' (sanat betimlemesi ve yorumu)"
+    },
+    {
+      "kicker": "03 · KÖKEN",
+      "title": "Kökeni <em>belirsiz</em>",
+      "body": [
+        "Gardiner, işaretin sandalet bağını ya da bir düğümü andırdığını ve bu yüzden o anlama gelebileceğini öne sürdü.",
+        "Bu görüş hâlâ tartışılır; birçok araştırmacı işaretin kumaş ya da kamıştan bir düğüm olduğunu düşünür."
+      ],
+      "src": "Wikipedia, 'Ankh' (Gardiner hipotezi ve alternatifleri)"
+    },
+    {
+      "kind": "steps",
+      "kicker": "ÖZET KART · KAYDET",
+      "title": "Üç <em>okuma</em>",
+      "steps": [
+        "<b>Sözcük</b>: 'yaşam' için bir yazı işareti",
+        "<b>Sahne</b>: tanrılar ankhı kralın burnuna tutar",
+        "<b>Köken</b>: sandalet bağı mı, düğüm mü; hâlâ tartışmalı"
+      ],
+      "note": "Bu hafta nefesinin yaşamınla nasıl bağlı olduğunu düşün; yorumlara bir kelimeyle yaz.<br>Kaydet; bu kartı nefesi hiç düşünmemiş birine gönder."
+    }
+  ]
+}
