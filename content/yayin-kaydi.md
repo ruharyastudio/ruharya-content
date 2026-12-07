@@ -40,3 +40,4 @@
 | 2026-12-04 | Öğreti carousel'i (20:30) | Atlas No. 13 · Ruh bir nefes mi? Stoacı pneûma (Diogenes Laertius VII, Stoacılar bölümü; Zenon, Antipater, Poseidonios) | Antik Yunan / Stoa | 6b12a5bbc9d39a7dab311f81 |
 | 2026-12-05 | Pratik carousel'i (20:30) | Dakikada altı nefes: rezonans hızı (Lehrer ve Gevirtz, Frontiers in Psychology 2014; doi 10.3389/fpsyg.2014.00756) | Modern / fizyoloji | 6b13f6f17e80376477004533 |
 | 2026-12-06 | Etkileşim (20:30) | Nefesini en son ne zaman fark ettin? Tek harfle cevap: A bu sabah, B bu hafta, C hatırlamıyorum (kaynaksız, deneyim sorusu) | Karşılaştırmalı değil (etkileşim) | 6b1548581c202fc1dc7fb4c1 |
+| 2026-12-07 | Öğreti carousel'i (20:30) | Atlas No. 14 · Ankh: Burnuna tutulan işaret (Mısır sanatında yaşam simgesi; Wikipedia "Ankh", Gardiner hipotezi tartışmalı) | Antik Mısır | 6b169a4784562ca6f2eecaab |
