@@ -1,0 +1,21 @@
+{
+  "theme": "dark",
+  "a": {
+    "kicker": "NEFES · REFLEKS",
+    "title": "Neden <em>esneriz?</em>",
+    "questions": [
+      "Esnemeyi kim başlatır?",
+      "Sıkıldığında mı, yorulduğunda mı?",
+      "Biri esnediğinde sen neden esnersin?"
+    ],
+    "foot": "Cevabı bilim de tam bilmiyor."
+  },
+  "b": {
+    "kicker": "BİLİNENLER VE TARTIŞMA",
+    "title": "Bir <em>hipotez</em>, tartışma",
+    "body": "Bir hipoteze göre esneme beyni serinletmeye yardım eder. Karşı görüşler sosyal bir işlev ya da başka açıklamalar savunur. Kanıt henüz kesin değil.",
+    "handle": "@ruharya"
+  },
+  "a_seconds": 9,
+  "b_seconds": 4
+}

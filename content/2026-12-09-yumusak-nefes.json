@@ -1,0 +1,50 @@
+{
+  "series": "NEFES GELENEKLERİ ATLASI · NO. 15",
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "ATLAS NO. 15 · TAO TE CHING 10",
+      "title": "Nefesi <em>yumuşatmak</em>",
+      "lead": "Lao Tzu onuncu bölümde bir soru sorar: nefesini bir bebek kadar yumuşak kılabilir misin?"
+    },
+    {
+      "kicker": "01 · METİN",
+      "title": "<em>zhuān qì zhì róu</em>: nefesi toplamak",
+      "body": [
+        "Tao Te Ching'in onuncu bölümü iki soruyla biter. Birincisi, nefesi (qì) bir noktada toplayıp bölünmeden sürdürebilir misin, ikincisi bu toplanmayı en yumuşak hâline getirip bir bebek gibi olabilir misin.",
+        "Legge'nin 1891 çevirisinde bu cümle, nefesi bütün dikkatle izlemek ve onu en yumuşak noktaya getirmek olarak okunur."
+      ],
+      "src": "Lao Tzu, Tao Te Ching 10 (Chinese: zhuān qì zhì róu, néng yīng'ér hū); J. Legge, 1891, Project Gutenberg no. 216"
+    },
+    {
+      "kicker": "02 · BEBEK İMGESİ",
+      "title": "<em>yīng'ér</em>: bebek",
+      "body": [
+        "Metin yumuşaklığı bir çocuk imgesiyle anlatır. Bebeğin nefesi zorlanmadan akar; metin bu akışı yetişkinin yeniden kazanmasını ister.",
+        "Bu bir öğreti sorusu olarak kalır. Metin bir yöntem tarif etmez, yalnızca sorar."
+      ],
+      "src": "Tao Te Ching 10, Legge çevirisi (1891); yorumu Türkçe aktarım, metin kopyalanmadı"
+    },
+    {
+      "kicker": "03 · İKİ SORU",
+      "title": "Bölünmeden <em>kalmak</em>",
+      "body": [
+        "Bölünmeyen dikkat ile yumuşaklık birlikte düşünülür. Biri olmadan öteki sürmez, diye okunabilir.",
+        "Bu iki soruyu bugün kendi nefesine sorabilirsin."
+      ],
+      "src": "Tao Te Ching 10 (Chinese original); Legge 1891"
+    },
+    {
+      "kind": "steps",
+      "kicker": "ÖZET KART · KAYDET",
+      "title": "Bir bölüm, <em>üç</em> kavram",
+      "steps": [
+        "<b>zhuān qì</b>: nefesi (qì) toplamak",
+        "<b>zhì róu</b>: yumuşaklığa ulaşmak",
+        "<b>yīng'ér</b>: bebek, yumuşaklığın imgesi"
+      ],
+      "note": "Bugün nefesinin en yumuşak olduğu anı yorumlara yaz.<br>Kaydet; bu kartı nefesine dikkat etmesi gereken birine gönder."
+    }
+  ]
+}
