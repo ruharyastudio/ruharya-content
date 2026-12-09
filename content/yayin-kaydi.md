@@ -41,3 +41,5 @@
 | 2026-12-05 | Pratik carousel'i (20:30) | Dakikada altı nefes: rezonans hızı (Lehrer ve Gevirtz, Frontiers in Psychology 2014; doi 10.3389/fpsyg.2014.00756) | Modern / fizyoloji | 6b13f6f17e80376477004533 |
 | 2026-12-06 | Etkileşim (20:30) | Nefesini en son ne zaman fark ettin? Tek harfle cevap: A bu sabah, B bu hafta, C hatırlamıyorum (kaynaksız, deneyim sorusu) | Karşılaştırmalı değil (etkileşim) | 6b1548581c202fc1dc7fb4c1 |
 | 2026-12-07 | Öğreti carousel'i (20:30) | Atlas No. 14 · Ankh: Burnuna tutulan işaret (Mısır sanatında yaşam simgesi; Wikipedia "Ankh", Gardiner hipotezi tartışmalı) | Antik Mısır | 6b169a4784562ca6f2eecaab |
+| 2026-12-09 | Öğreti carousel'i (derin, 20:30) | Atlas No. 15 · Tao Te Ching 10: nefesi yumuşatmak (專氣致柔 zhuān qì zhì róu, 能嬰兒乎; Legge 1891, Gutenberg 216) | Taocu | 6b193d466d02bc7ff130e039 |
+| 2026-12-10 | Reels (12:30) | Neden esneriz? Esneme hipotezi ve tartışması (Gallup & Eldakar 2013, Frontiers in Neuroscience; kanıt kesin değil) | Bilim | 6b193d496d02bc7ff130e223 |
