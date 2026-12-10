@@ -1,0 +1,50 @@
+{
+  "series": "NEFES VE BİLİM · KARBONDİOKSİT",
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "NEFES VE BİLİM · CO₂",
+      "title": "Nefes alma isteğini <em>kim</em> ayarlar?",
+      "lead": "Sağlıklı bir yetişkinde solunum ritmini büyük ölçüde karbondioksit belirler; oksijen ise normal koşullarda ikinci planda kalır."
+    },
+    {
+      "kicker": "01 · SORU",
+      "title": "Nefesi <em>ne</em> ayarlar?",
+      "body": [
+        "Nefesin hızı ve derinliği, beyin sapındaki merkezlerin kandaki ve beyin sıvısındaki kimyasal dengeyi sürekli okumasıyla ayarlanır.",
+        "Bu okuma fark etmeden, dakika dakika sürer."
+      ],
+      "src": "Guyenet ve Bayliss, Neuron 87 (2015): 946–961, doi 10.1016/j.neuron.2015.08.001"
+    },
+    {
+      "kicker": "02 · KARBONDİOKSİT",
+      "title": "Atık gaz, <em>sinyal</em> de olur",
+      "body": [
+        "Hücreler enerji üretirken karbondioksit çıkarır; akciğerler bunu dışarı verir.",
+        "CO₂ kanda ve beyin sıvısında asitlik dengesini değiştirdiği için aynı zamanda bir kimyasal sinyal olarak okunur. Derleme, merkezi kemoreseptörlerin bu değişimi algılayıp solunumu ayarladığını özetler."
+      ],
+      "src": "Guyenet ve Bayliss (2015), derleme; ayrıntılı mekanizma hâlâ araştırılıyor"
+    },
+    {
+      "kicker": "03 · OKSİJEN",
+      "title": "Oksijen <em>yedek</em> bir sinyaldir",
+      "body": [
+        "Oksijen de algılanır; düşük oksijen, boyundaki periferik kemoreseptörleri uyarır ve solunumu artırır.",
+        "Ancak normal koşullarda nefes ritmi, oksijen belirgin biçimde düşmeden önce karbondioksitin yükselmesiyle ayarlanır. Bu bir genellemedir; durumlara göre değişir."
+      ],
+      "src": "Guyenet ve Bayliss (2015) ve standart solunum fizyolojisi ders kitapları"
+    },
+    {
+      "kind": "steps",
+      "kicker": "ÖZET KART · KAYDET",
+      "title": "Üç cümle, <em>bir denge</em>",
+      "steps": [
+        "<b>CO₂</b>: hücrenin atığı ve aynı zamanda beyne giden bir sinyal",
+        "<b>Beyin sapı</b>: kimyasal dengeyi okuyup solunum hızını ayarlar",
+        "<b>Sınır</b>: bu bir derleme özetidir; her durumda geçerli bir kural değildir"
+      ],
+      "note": "Bugün nefesinin hızını bir an gözlemle; hangi anda hızlandığını yorumlara yaz.<br>Kaydet; bu kartı nefesini hiç düşünmemiş birine gönder."
+    }
+  ]
+}
