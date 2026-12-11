@@ -1,0 +1,50 @@
+{
+  "series": "NEFES GELENEKLERİ ATLASI · NO. 16",
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "ATLAS NO. 16 · MENCİUS 2A.2",
+      "title": "Büyük ve akan <em>qì</em>",
+      "lead": "Mencius, bir enerjinin zorlamadan nasıl büyüyebileceğini sorar. Bu bir nefes midir?"
+    },
+    {
+      "kicker": "01 · METİN",
+      "title": "<em>hào rán zhī qì</em>: büyük, akan",
+      "body": [
+        "Mencius'un İkinci Kitabı'nın ikinci bölümünde, kendisine sorulan “büyük ve akan qì” tarif edilir. Metne göre bu kuvvet çok büyük ve çok güçlüdür.",
+        "Metin bu kuvveti bir solunum tekniği olarak anlatmaz; ahlaki bir yönelimin sonucu olarak tarif eder."
+      ],
+      "src": "Mencius 2A.2 (Gōngsūn Chǒu I); J. Legge, The Chinese Classics vol. II, 1895 (Wikisource); Türkçe aktarım bizim"
+    },
+    {
+      "kicker": "02 · FİLİZ ÖYKÜSÜ",
+      "title": "Birikerek, <em>zorlamadan</em>",
+      "body": [
+        "Metne göre bu qì doğru eylemlerin birikmesiyle oluşur; tek bir iyi eylemle elde edilmez. Bunun sürekli bir pratik olması gerekir, ama büyütmeye zorlanmaz.",
+        "Öyküde Song'lu bir adam ekinlerinin uzamadığını görüp filizleri çeker. Sonuç: ekinler solar."
+      ],
+      "src": "Mencius 2A.2 (Song'lu adam öyküsü); Legge 1895 çevirisinden Türkçe aktarım"
+    },
+    {
+      "kicker": "03 · SINIR",
+      "title": "Nefes mi, <em>enerji</em> mi?",
+      "body": [
+        "Qì sözcüğü nefes, hava ve enerji anlamlarına gelebilir. Mencius'un qì'si ise ahlaki bir birikimle tarif edilir; bunu doğrudan bir solunum yöntemine çevirmek metnin sınırını aşar.",
+        "Bu bölümde nefesin kendisine dair bir yöntem yok. Yalnızca sabrı ve zorlamamayı sorar."
+      ],
+      "src": "Sözcük anlamı için Türkçe sözlükler; metin Legge 1895"
+    },
+    {
+      "kind": "steps",
+      "kicker": "ÖZET KART · KAYDET",
+      "title": "Üç <em>sözcük</em>, bir sabır",
+      "steps": [
+        "<b>hào rán</b>: büyük ve akan",
+        "<b>jí yì</b>: doğru eylemlerin birikimi",
+        "<b>wù zhù zhǎng</b>: büyütmeye zorlamamak"
+      ],
+      "note": "Bugün içten büyüttüğün küçük bir şeyi yorumlara yaz.<br>Kaydet; bu kartı sabırlı olması gereken birine gönder."
+    }
+  ]
+}
