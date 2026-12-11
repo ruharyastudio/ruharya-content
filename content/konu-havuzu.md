@@ -8,6 +8,7 @@ Kullanılan konu `yayin-kaydi.md`'ye işlenir; bu listeden silinmez, yanına ✅
 - ✅ Beş vāyu (pañca prāṇa): prāṇa, apāna, samāna, udāna, vyāna — Praśna Upaniṣad 3 — panel fikri i08 (2026-11-02, Atlas No. 2)
 - ✅ Nāḍī'ler: iḍā, piṅgalā, suṣumnā; ay ve güneş kanalı imgesi — Haṭha Yoga Pradīpikā — 2026-11-13 (Atlas No. 6; BU 2.1.19, HYP 2.7-10, 2.42, 3.110, 4.17-18)
 - ✅ "Nefes oynaksa zihin de oynaktır": nefes–zihin bağı — Haṭha Yoga Pradīpikā 2.2 — 2026-11-11 (Atlas No. 5, derin + Reels hunisi; sthāṇu, HYP 2.15-16 uyarısı)
+- ✅ Mencius 2A.2: büyük ve akan qì, doğru eylemlerin birikimi ve zorlamamak (hào rán, jí yì, wù zhù zhǎng) — Legge 1895 (Wikisource) — 2026-12-11 (Atlas No. 16; qì nefes değil, sınır notu yazıldı)
 - Kumbhaka kavramı (anlatım düzeyinde, uygulama tarifi verme) — Haṭha Yoga Pradīpikā 2. bölüm
 - ✅ Nakşibendî "hûş der dem": her nefeste uyanıklık — Abdülhâlık Gucdüvânî'ye atfedilen sekiz ilke — 2026-11-04 (ilk Reels hunisi)
 - Arapça n-f-s kökü: nefes, nefs, nefîs arasındaki bağ
