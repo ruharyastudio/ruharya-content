@@ -45,3 +45,4 @@
 | 2026-12-10 | Reels (12:30) | Neden esneriz? Esneme hipotezi ve tartışması (Gallup & Eldakar 2013, Frontiers in Neuroscience; kanıt kesin değil) | Bilim | 6b193d496d02bc7ff130e223 |
 | 2026-12-10 | Bilim carousel'i (20:30) | Nefes alma isteğini kim ayarlar? Karbondioksit ve beyin sapı (Guyenet ve Bayliss, Neuron 2015, doi 10.1016/j.neuron.2015.08.001; derleme, mekanizma tartışmalı) | Bilim (Guyenet ve Bayliss, 2015) | 6b1a8e63ed59ea56ee9ff2f8 |
 | 2026-12-11 | Öğreti carousel'i (20:30) | Büyük ve akan qì: Mencius 2A.2 (Atlas No. 16; Legge 1895; birikim ve zorlamamak, hào rán / jí yì / wù zhù zhǎng) | Konfüçyüsçü / Mencius | 6b1be038baead1aa1b008ccd |
+| 2026-12-12 | Pratik carousel'i (20:30) | Kaburga nefesi: yan kaburgaları hissetmek (OpenStax, Anatomy & Physiology 22.3; SickKids, Lateral costal breathing, 2024; dudak ve diyafram varyasyonu yok) | Modern / fizyoloji | 6b1d3186bc9ba00e3261d977 |
