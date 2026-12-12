@@ -1,0 +1,45 @@
+{
+  "series": "NEFES PRATİĞİ",
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "PRATİK · KABURGA NEFESİ",
+      "title": "Nefesin <em>yan kaburgalarda</em>",
+      "lead": "Dün Mencius'un birikim ve zorlamamak öğüdünü konuştuk; bugün nefesi zorlamadan, iki yanını hissederek."
+    },
+    {
+      "kind": "text",
+      "kicker": "01 · KÖKEN",
+      "title": "Kaburgalar da <em>nefes alır</em>",
+      "body": [
+        "Nefesin ana kası diyaframdır; ama normal nefes alırken göğüs kafesi arasındaki <b>dış interkostal kaslar</b> da en çok iş yapan kaslar arasındadır.",
+        "Klinik solunum egzersizlerinde, göğüs kafesinin yan tarafını genişletmeye odaklanan bu teknik de kullanılır."
+      ],
+      "src": "OpenStax, Anatomy & Physiology, 22.3 · SickKids, Lateral costal breathing (2024)"
+    },
+    {
+      "kind": "steps",
+      "kicker": "02 · UYGULAMA",
+      "title": "4 adımda <em>yan kaburgalar</em>",
+      "steps": [
+        "Rahat otur: sırtın dik, omuzların gevşek.",
+        "Ellerini iki yan kaburgana koy; eller yalnızca rehber olsun.",
+        "Yavaş ve derin al; yan göğüs duvarının dışa açıldığını hisset.",
+        "Sakin ver; kaburgaların yerine döndüğünü izle. Önce <b>1-2 dakika</b>, sonra nefesini izleyerek devam et."
+      ],
+      "note": "Baş dönerse ya da göğsünde ağrı olursa dur ve normal nefesine dön. Nefesi tutma, zorlama; bu pratik sakin ve ritmik olmalı."
+    },
+    {
+      "kind": "steps",
+      "kicker": "ÖZET KART · KAYDET",
+      "title": "Üç anahtar, <em>iki yan</em>",
+      "steps": [
+        "<b>Eller yanda</b>: kaburgaları hisset",
+        "<b>Yavaş al</b>: yan göğüs açılır",
+        "<b>Sakin ver</b>: zorlamadan geri dön"
+      ],
+      "note": "Bugün kaburgalarını hissettin mi? Yorumlara yaz.<br>Kaydet; nefesine dikkat etmesi gereken birine gönder."
+    }
+  ]
+}
